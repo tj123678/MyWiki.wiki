@@ -1,4 +1,4 @@
 # Android
 # IOS
 # UNITY
-#REDIRECT [[首页]]
+#REDIRECT [[test]]
