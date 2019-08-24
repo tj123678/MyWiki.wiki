@@ -1,4 +1,4 @@
 # Android
 # IOS
 # UNITY
-#REDIRECT [[test]]
+[[test]]
